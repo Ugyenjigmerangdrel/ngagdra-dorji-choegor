@@ -1,5 +1,6 @@
 "use client";
 
+import { titleCase } from "@/lib/text";
 import type { ReactNode } from "react";
 import { useFormStatus } from "react-dom";
 import type { FormState } from "@/lib/forms";
@@ -24,7 +25,7 @@ export function Field({
   return (
     <div className={`field${error ? " field--error" : ""} ${className}`.trim()}>
       <label htmlFor={name}>
-        {label}
+        {titleCase(label)}
         {required ? <span className="field__mark" aria-hidden="true"> *</span> : null}
         {optional ? <span className="field__optional"> (optional)</span> : null}
       </label>

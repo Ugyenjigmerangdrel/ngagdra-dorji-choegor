@@ -57,7 +57,7 @@ export function MemberPayForm({ monthlyAmount }: { monthlyAmount: number }) {
       </div>
 
       <div className={`field${errors.amount ? " field--error" : ""}`}>
-        <label htmlFor="amount">Amount paid (Nu.)</label>
+        <label htmlFor="amount">Amount Paid (Nu.)</label>
         <input id="amount" name="amount" type="text" inputMode="numeric" autoComplete="off" maxLength={9} value={amount} onChange={(event) => setAmount(event.target.value)} aria-invalid={errors.amount ? true : undefined} aria-describedby={errors.amount ? "amount-error" : undefined} />
         {errors.amount ? <p className="field__error" id="amount-error">{errors.amount}</p> : null}
       </div>
@@ -81,7 +81,7 @@ export function MemberPayForm({ monthlyAmount }: { monthlyAmount: number }) {
           {/* eslint-disable-next-line @next/next/no-img-element -- a local preview of the member's own file */}
           {file && preview ? <img src={preview} alt="" /> : null}
           <span className="picker__text">
-            <strong>{file ? file.name : "Add screenshot"}</strong>
+            <strong>{file ? file.name : "Add Screenshot"}</strong>
             <span>{file ? "Tap to choose a different one" : "From your photos or files"}</span>
           </span>
         </label>
@@ -89,7 +89,7 @@ export function MemberPayForm({ monthlyAmount }: { monthlyAmount: number }) {
       </div>
 
       <div className="field">
-        <label htmlFor="reference">Journal or transaction number<span className="field__optional"> (optional)</span></label>
+        <label htmlFor="reference">Journal or Transaction Number<span className="field__optional"> (optional)</span></label>
         <input id="reference" name="reference" type="text" inputMode="text" autoComplete="off" maxLength={120} defaultValue={back?.reference ?? ""} />
       </div>
 
