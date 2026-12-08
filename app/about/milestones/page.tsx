@@ -1,3 +1,4 @@
+import { titleCase } from "@/lib/text";
 import { AboutNav, AboutPager } from "@/components/AboutNav";
 import { TextLink } from "@/components/Editorial";
 import { PageHeader } from "@/components/PageHeader";
@@ -22,7 +23,7 @@ export default function MilestonesPage() {
           <ol className="timeline">
             {milestones.entries.map((entry) => (
               <li key={entry.id} id={entry.id}>
-                <h2>{entry.label}</h2>
+                <h2>{titleCase(entry.label)}</h2>
                 <div>
                   <p>{entry.body}</p>
                   {entry.href ? <TextLink href={entry.href}>View event</TextLink> : null}

@@ -1,3 +1,4 @@
+import { titleCase } from "@/lib/text";
 import { Arrow } from "@/components/Arrow";
 import { AboutNav, AboutPager } from "@/components/AboutNav";
 import { EditorialImage } from "@/components/EditorialImage";
@@ -25,7 +26,7 @@ export default function HeritagePage() {
           <nav aria-label="On this page">
             <p className="eyebrow">On this page</p>
             <ul className="page-index">
-              {heritage.sections.map((section) => <li key={section.id}><a href={`#${section.id}`}>{section.title}<Arrow direction="down" /></a></li>)}
+              {heritage.sections.map((section) => <li key={section.id}><a href={`#${section.id}`}>{titleCase(section.title)}<Arrow direction="down" /></a></li>)}
             </ul>
           </nav>
         }
@@ -37,7 +38,7 @@ export default function HeritagePage() {
           <section className={`section${index === 1 ? " section--band" : index ? " section--rule" : ""}`} id={section.id} key={section.id} aria-labelledby={`${section.id}-title`}>
             <div className="container rail">
               <div className="rail__head">
-                <h2 id={`${section.id}-title`}>{section.title}</h2>
+                <h2 id={`${section.id}-title`}>{titleCase(section.title)}</h2>
                 {figure ? <EditorialImage {...figure} sizes="(max-width: 860px) calc(100vw - 40px), 30vw" aspect="4 / 3" className="rail__figure" /> : null}
               </div>
               <div className="rail__body prose">

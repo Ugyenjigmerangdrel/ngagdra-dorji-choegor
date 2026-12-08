@@ -1,3 +1,4 @@
+import { headingCase } from "@/lib/text";
 import { fillSizes } from "@/lib/images";
 import Image from "next/image";
 import type { ReactNode } from "react";
@@ -41,7 +42,7 @@ export function PageHeader({ eyebrow, title, lead, kicker, crumbs, actions, asid
           {crumbs ? <Breadcrumbs items={crumbs} /> : null}
           {eyebrow ? <p className="eyebrow">{eyebrow}</p> : null}
           {kicker ? <p className="page-header__kicker">{kicker}</p> : null}
-          <h1>{title}</h1>
+          <h1>{headingCase(title)}</h1>
           {leads.map((text, index) => <p className={index === 0 ? (dek ? "lead lead--dek" : "lead") : "page-header__more"} key={text}>{text}</p>)}
           {actions ? <div className="actions">{actions}</div> : null}
         </div>

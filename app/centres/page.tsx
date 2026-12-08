@@ -1,3 +1,4 @@
+import { titleCase } from "@/lib/text";
 import { Arrow } from "@/components/Arrow";
 import Link from "next/link";
 import { SectionHead, TextLink } from "@/components/Editorial";
@@ -44,7 +45,7 @@ export default function CentresPage() {
       <section className="section section--band" id="directory" aria-labelledby="directory-title">
         <div className="container">
           <div className="section-head section-head--wide">
-            <h2 id="directory-title">{network.length} places of practice across eastern Bhutan.</h2>
+            <h2 id="directory-title">{titleCase(`${network.length} places of practice across eastern Bhutan.`)}</h2>
           </div>
           <nav aria-label="Jump to a Dzongkhag">
             <ul className="district-index">

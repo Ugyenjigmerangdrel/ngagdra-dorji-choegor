@@ -1,3 +1,4 @@
+import { headingCase, titleCase } from "@/lib/text";
 import { Arrow } from "@/components/Arrow";
 import Link from "next/link";
 import type { ReactNode } from "react";
@@ -23,7 +24,7 @@ export function SectionHead({
   return (
     <div className="section-head">
       {eyebrow ? <p className="eyebrow">{eyebrow}</p> : null}
-      <Heading id={id}>{title}</Heading>
+      <Heading id={id}>{headingCase(title)}</Heading>
       {intros.map((text) => <p key={text}>{text}</p>)}
       {action ? <TextLink href={action.href}>{action.label}</TextLink> : null}
     </div>
@@ -64,7 +65,7 @@ export function Teaser({
     <>
       {media}
       {meta ? <p className="teaser__meta">{meta}</p> : null}
-      <Heading className="teaser__title">{title}</Heading>
+      <Heading className="teaser__title">{titleCase(title)}</Heading>
       {texts.map((line) => <p className="teaser__text" key={line}>{line}</p>)}
       {href ? <span className="cue">{cta}<Arrow /></span> : <span className="cue cue--pending">In preparation</span>}
     </>
@@ -84,7 +85,7 @@ export function PendingList({ items, label = "In preparation" }: { items: { titl
         {items.map((item) => (
           <li key={item.title}>
             {item.meta ? <span className="pending__meta">{item.meta}</span> : null}
-            <strong>{item.title}</strong>
+            <strong>{titleCase(item.title)}</strong>
             <span className="pending__text">{Array.isArray(item.text) ? item.text.join(" ") : item.text}</span>
           </li>
         ))}
@@ -100,7 +101,7 @@ export function Steps({ steps, label }: { steps: { title: string; body: string }
       {steps.map((step, index) => (
         <li key={step.title}>
           <span className="index">{String(index + 1).padStart(2, "0")}</span>
-          <h3>{step.title}</h3>
+          <h3>{titleCase(step.title)}</h3>
           <p>{step.body}</p>
         </li>
       ))}

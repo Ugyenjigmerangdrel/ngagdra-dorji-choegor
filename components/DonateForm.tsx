@@ -15,7 +15,7 @@ export function DonateForm({ online, initial = {} }: { online: boolean; initial?
   if (state.status === "done") {
     return (
       <div className="form-done" role="status">
-        <h3>Thank you for your donation</h3>
+        <h3>Thank You for Your Donation</h3>
         <dl className="facts">
           <div><dt>Reference</dt><dd>{state.code}</dd></div>
           <div><dt>Name</dt><dd>{state.name}</dd></div>

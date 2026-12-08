@@ -100,6 +100,7 @@ h2.eyebrow { font-family: var(--sans); font-size: 12px; line-height: 1.4; letter
 .rail { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap); align-items: start; }
 .rail + .rail { margin-top: var(--space-block); }
 .rail__head { grid-column: 1 / span 4; }
+.rail__head > .editorial-image { margin-top: 32px; }
 .rail__body { grid-column: 6 / span 7; min-width: 0; }
 .rail--top .rail__body { padding-top: 6px; }
 .rail__head--sticky { position: sticky; top: calc(var(--header-h) + 32px); }

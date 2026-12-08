@@ -34,7 +34,7 @@ export const centres: Centre[] = [
       dek: "A place foretold by a master",
       sections: [
         { body: [
-          "The story of Lamai Goenpa begins with Lopen Moenlam Rabzang, originally from Trongsa, Bhutan, and one of the close and accomplished disciples of Togden Shakya Shri. Lopen Moenlam Rabzang spent many years studying and practicing with his guru in Kham, Tibet. Before he returned to Bhutan, Togden Shakya Shri gave him a prophecy and instructed him to build a temple at a particular place in the East.",
+          "The story of Lamai Goenpa begins with Lopen Moenlam Rabzang, originally from Trongsa, Bhutan, and one of the close and accomplished disciples of Togden Shakya Shri. Lopen Moenlam Rabzang spent many years studying and practising with his guru in Kham, Tibet. Before he returned to Bhutan, Togden Shakya Shri gave him a prophecy and instructed him to build a temple at a particular place in the East.",
           "Following his guru's instructions, Lopen Moenlam Rabzang began his search.",
           "His journey took him first to Sigar Monastery and eventually to Judan Monastery at the Chenla mountain pass. There, he encountered an old man wearing a yellow robe. When asked the name of the ridge opposite, the man replied, “Tshephu.” When asked his own name, he replied, “Tshetu.”",
           "Before leaving Tibet, Lopen Moenlam Rabzang had received several precious statues from Togden Shakya Shri, including a statue of Tshepagme, the Buddha of Longevity.",
@@ -76,7 +76,7 @@ export const centres: Centre[] = [
       dek: "From a historic seat of meditation to a living retreat centre",
       sections: [
         { body: [
-          "Located in Khabti village in Tashigang, Chi-Phu Goenpa formerly known as Khabti Goenpa has a history stretching back to the nineteenth century.",
+          "Located in Khabti village in Trashigang, Chi-Phu Goenpa formerly known as Khabti Goenpa has a history stretching back to the nineteenth century.",
           "Around 1837, Drubthob Thogmay Dorji, a descendant of Drubchen Kuenzang Choephel, travelled from Mongar to Khabti Hill and established his seat there. He built a temple and established a retreat programme, and the place flourished as a centre of meditation.",
           "Over time, however, the centre gradually declined, particularly after the passing of three generations of descendants of Drubthob Thogmay Dorji.",
         ] },
@@ -108,7 +108,7 @@ export const centres: Centre[] = [
   {
     slug: "morphu-drubdey",
     name: "Morphu Drubdey",
-    place: "Bikhar, Tashigang",
+    place: "Bikhar, Trashigang",
     district: "Trashigang",
     type: "Retreat centre",
     summary: ["Morphu Drubdey grew from the individual retreat houses established by disciples of Drubthob Thogmay Dorji in Bikhar, who came to the area to practise and meditate on their guru's teachings. After years of decline, the retreat centre was revived in 1990 at the request of the Bikhar community and lay monks. Named after the surrounding mountains and local protector deity, Morphu Drubdey continues to host monks undertaking three- to six-year meditation retreats."],
@@ -196,7 +196,7 @@ export const centres: Centre[] = [
         { heading: "The 108 yogic disciples", body: [
           "Drubchen Kuenzang Chophel is said to have had 108 yogic disciples. Among them was Drukdra Choephel, one of his principal disciples, who later meditated in a cave where his students eventually established Drubkhang Goenpa in Wamrong, Pemagatshel.",
           "The disciples lived secluded lives dedicated to practice. They built their own simple huts and chortens for prayer and meditation and sustained themselves through their own labour. Grinding stones and grain crushers associated with this way of life are said to remain at the site.",
-          "The influence of these practitioners extended far beyond Larjab Drakar Choeling. Their disciples and descendants spread throughout eastern Bhutan, contributing to the establishment and continuation of numerous monasteries, retreat centres and sacred places in Tashigang, Tashi Yangtse, Mongar and Pemagatshel.",
+          "The influence of these practitioners extended far beyond Larjab Drakar Choeling. Their disciples and descendants spread throughout eastern Bhutan, contributing to the establishment and continuation of numerous monasteries, retreat centres and sacred places in Trashigang, Trashiyangtse, Mongar and Pemagatshel.",
           "In this way, the story of Larjab Drakar Choeling is also part of a much wider story: the transmission of a living practice tradition across eastern Bhutan.",
         ] },
         { heading: "The story of Drubthob Zampa", body: [
@@ -320,17 +320,17 @@ export const centres: Centre[] = [
   {
     slug: "togden-choeling-drubdey",
     name: "Togden Choeling Drubdey",
-    place: "Gongthung, Tashigang",
+    place: "Gongthung, Trashigang",
     district: "Trashigang",
     type: "Retreat centre",
-    summary: ["Established in 2003 in Yangnyer village, Togden Choeling Drubdey transformed a once-abandoned and feared site into one of the region’s major retreat centres.", "The centre includes a temple, Mahakala temple and retreat houses for sixteen practitioners. At its heart is a remarkable three-dimensional Chakrasamvara mandala, described as the largest of its kind in Bhutan, standing approximately twenty-two feet high and thirteen feet long.", "Today, the centre is under the full management of Tashigang Rabdey."],
+    summary: ["Established in 2003 in Yangnyer village, Togden Choeling Drubdey transformed a once-abandoned and feared site into one of the region’s major retreat centres.", "The centre includes a temple, Mahakala temple and retreat houses for sixteen practitioners. At its heart is a remarkable three-dimensional Chakrasamvara mandala, described as the largest of its kind in Bhutan, standing approximately twenty-two feet high and thirteen feet long.", "Today, the centre is under the full management of Trashigang Rabdey."],
     story: {
       title: "Togden Choeling Drubdey",
       dek: "From an abandoned village to a place of practice",
       sections: [
         { body: [
-          "Togden Choeling Drubdey is located in the middle of Yangnyer village, facing Tashigang Dzong. When the retreat centre was first established, the surrounding area was largely abandoned. The village’s approximately one hundred households had moved to Pema Koed, leaving behind the ruins of their former homes.",
-          "In 2003, Tashigang Lam Neten Singye Rinchen and H.E. Gyeltshen Trulku Rinpoche established Togden Choeling Retreat Centre at the site.",
+          "Togden Choeling Drubdey is located in the middle of Yangnyer village, facing Trashigang Dzong. When the retreat centre was first established, the surrounding area was largely abandoned. The village’s approximately one hundred households had moved to Pema Koed, leaving behind the ruins of their former homes.",
+          "In 2003, Trashigang Lam Neten Singye Rinchen and H.E. Gyeltshen Trulku Rinpoche established Togden Choeling Retreat Centre at the site.",
         ] },
         { heading: "Transforming fear into practice", body: [
           "Before the retreat centre was established, a local belief held that the area was inhabited by evil spirits. People from neighbouring communities were reportedly reluctant to visit the place, even during the daytime.",
@@ -340,7 +340,7 @@ export const centres: Centre[] = [
           "The retreat centre consists of a main temple, a Mahakala temple and retreat houses accommodating sixteen practitioners. The temple is surrounded by eight stupas, traditionally associated with protecting the sacred site from local spirits. At the centre is one of the most distinctive features of Togden Choeling: a large three-dimensional Chakrasamvara mandala. The mandala is described as the largest three-dimensional Chakrasamvara mandala in Bhutan, measuring approximately twenty-two feet in height and thirteen feet in length. Its scale and detailed construction make it an important feature of the centre and offer visitors an unusual opportunity to encounter this sacred form of Vajrayana representation.",
         ] },
         { heading: "A place open to pilgrims", body: [
-          "The sacred site draws people beyond the immediate community, offering devotees and visitors from Bhutan and elsewhere an opportunity to pay homage. Today, Togden Choeling Drubdey is under the full management of Tashigang Rabdey, continuing its role as a place of retreat and religious practice.",
+          "The sacred site draws people beyond the immediate community, offering devotees and visitors from Bhutan and elsewhere an opportunity to pay homage. Today, Togden Choeling Drubdey is under the full management of Trashigang Rabdey, continuing its role as a place of retreat and religious practice.",
         ] },
       ],
     },
@@ -384,7 +384,7 @@ export const centres: Centre[] = [
     type: "Institute for Vajrayana Studies",
     hub: true,
     image: { src: "/media/institution/ngagdra-development-2006-2020.jpg", alt: "Two views of the Ngagdra site above Kurizampa, in 2006 before construction and in 2020", caption: "The Ngagdra site in 2006 and in 2020.", aspect: "1 / 1", objectFit: "contain" },
-    summary: ["Ngagdra Dorji Choegar was established in 2007 to provide a permanent place for advanced Vajrayana study and training. Before its establishment, monks travelled between locations each year to receive teachings, empowerments and oral transmissions from H.E. Gyeltshen Trulku Rinpoche.", "Today, the institute serves as the central learning and training ground for practitioners preparing for retreat, as well as for those returning from three-, six- and nine-year retreats for further instruction. With nearly two hundred monks enrolled across various courses, it connects study, practice and retreat across the wider Ngagdra network. At its heart stands a monumental Hevajra statue, formally consecrated in 2015. The institute also houses classrooms, dormitories, a Dharma Assembly Hall, Rinpoche’s residence and a major collection of Buddhist texts.", "More than an institute, Ngagdra Dorji Choegar is the educational foundation of a living Vajrayana tradition."],
+    summary: ["Ngagdra Dorji Choegar was established in 2007 to provide a permanent place for advanced Vajrayana study and training. Before its establishment, monks travelled between locations each year to receive teachings, empowerments and oral transmissions from H.E. Gyeltshen Trulku Rinpoche.", "Today, the institute serves as the central learning and training ground for practitioners preparing for retreat, as well as for those returning from three-, six- and nine-year retreats for further instruction. With nearly 200 monks enrolled across various courses, it connects study, practice and retreat across the wider Ngagdra network. At its heart stands a monumental Hevajra statue, formally consecrated in 2015. The institute also houses classrooms, dormitories, a Dharma Assembly Hall, Rinpoche’s residence and a major collection of Buddhist texts.", "More than an institute, Ngagdra Dorji Choegar is the educational foundation of a living Vajrayana tradition."],
     story: {
       title: "Ngagdra Dorji Choegar",
       dek: "The heart of the Ngagdra network",
@@ -422,7 +422,7 @@ export const centres: Centre[] = [
           "These teachings provide an important framework for understanding what makes Ngagdra different from a general Buddhist educational institution. Its purpose is not only to transmit Buddhist philosophy, but to preserve a complete path of Vajrayana study, meditation and practice.",
         ] },
         { heading: "Preparing practitioners for the path", body: [
-          "Today, nearly two hundred monks are enrolled in various courses at the institute.",
+          "Today, nearly 200 monks are enrolled in various courses at the institute.",
           "Students receive training across multiple areas before progressing into deeper retreat and practice. Those who have completed long-term retreats can also return to receive further instructions, creating a continuous cycle between education and retreat.",
           "The institute therefore functions as a central point within the larger network: practitioners may begin their training here, move into retreat centres across eastern Bhutan, return for further instruction, and then continue into more advanced stages of practice or serve within monasteries and nunneries.",
         ] },
@@ -451,7 +451,7 @@ export const centres: Centre[] = [
       dek: "A place where the lineage returned to practice",
       sections: [
         { body: [
-          "Darchen Goenpa is located at Kurtoe Minjey in Lhuentse, near the ancient trail once used by kings, ministers and officials travelling between Tashi Yangtse and Lhuentse. The site carries a particular connection to the Ngagdra lineage: Thruelzhig Gyeltshen Marpo, predecessor of H.E. Gyeltshen Trulku Rinpoche, established a modest retreat house here in 1918 and meditated at the site.",
+          "Darchen Goenpa is located at Kurtoe Minjey in Lhuentse, near the ancient trail once used by kings, ministers and officials travelling between Trashiyangtse and Lhuentse. The site carries a particular connection to the Ngagdra lineage: Thruelzhig Gyeltshen Marpo, predecessor of H.E. Gyeltshen Trulku Rinpoche, established a modest retreat house here in 1918 and meditated at the site.",
         ] },
         { heading: "Continuing a place of practice", body: [
           "In 1978, at the request of the local community, Rinpoche built a temple where his predecessor's retreat house had stood. He also constructed a retreat house for four monks undertaking intensive meditation retreats. His Majesty the Fourth Druk Gyalpo, Jigme Singye Wangchuck, granted four acres of land around Darchen Goenpa to support the development of a temple and retreat centres.",
@@ -472,7 +472,7 @@ export const centres: Centre[] = [
   {
     slug: "mani-dundrup-ling",
     name: "Mani Dundrup Ling",
-    place: "Khaling, Tashigang",
+    place: "Khaling, Trashigang",
     district: "Trashigang",
     type: "Retreat centre",
     summary: ["On a ridge overlooking Droel Woong, a traditional account tells of a young girl who encountered twenty-one Taras and brought one sacred statue home. Recognizing the site as auspicious, H.E. Gyeltshen Trulku Rinpoche established Mani Dundrup Ling in 2012 as a place especially for elderly lay practitioners devoted to intensive mantra recitation."],
@@ -481,12 +481,12 @@ export const centres: Centre[] = [
       dek: "A place remembered through Tara",
       sections: [
         { body: [
-          "Mani Dundrup Ling sits on a ridge overlooking Droel Woong village in Khaling, Tashigang. The place carries a traditional account of an extraordinary encounter involving a village girl and twenty-one Taras.",
+          "Mani Dundrup Ling sits on a ridge overlooking Droel Woong village in Khaling, Trashigang. The place carries a traditional account of an extraordinary encounter involving a village girl and twenty-one Taras.",
         ] },
         { heading: "The story of the twenty-one Taras", body: [
           "In the 1930s or 1940s, a young village girl was said to have been tending her cows when a small bird repeatedly approached her, singing. When she followed the bird to the top of the ridge, she discovered its nest.",
           "As she leaned forward to pick up an egg, she heard profound religious music. Looking up, she saw twenty-one Taras descending through the rays of the setting sun and entering a hole in the rocks. Twenty disappeared into the opening. The girl caught the last Tara, which transformed into a statue. She brought the sacred statue home to her father.",
-          "The statue was later offered to the Governor of Tashigang, also known as Sey Dopola, in exchange for exemption from tax payments. Lama Moenlam Rabzang, a disciple of Togdhen Shakya Shri and close friend of the Governor, subsequently requested the statue. According to the source, it has since been preserved at Kangpar Lamai Goenpa.",
+          "The statue was later offered to the Governor of Trashigang, also known as Sey Dopola, in exchange for exemption from tax payments. Lama Moenlam Rabzang, a disciple of Togdhen Shakya Shri and close friend of the Governor, subsequently requested the statue. According to the source, it has since been preserved at Kangpar Lamai Goenpa.",
           "The village where the girl originated came to be known as Droel Woong, meaning “The Land of Tara.”",
         ] },
         { heading: "A retreat centre for devoted practitioners", body: [
@@ -595,7 +595,7 @@ export const centres: Centre[] = [
       dek: "Returning practice to an old seat",
       sections: [
         { body: [
-          "Shamey Drubdey, also known as Shamé Monastery, is situated on the upper ridge of Gyal Phu in Mongar.",
+          "Shamey Drubdey, also known as Shamé Monastery, is situated on the upper ridge of Gyal-phu in Mongar.",
           "The monastery is traditionally regarded as an ancient seat of the lineage holders of Pema Lingpa.",
         ] },
         { heading: "From abandonment to retreat", body: [

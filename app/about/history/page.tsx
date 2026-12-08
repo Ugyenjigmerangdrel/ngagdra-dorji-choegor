@@ -1,5 +1,7 @@
+import { titleCase } from "@/lib/text";
 import { AboutNav, AboutPager } from "@/components/AboutNav";
 import { TextLink } from "@/components/Editorial";
+import { EditorialImage } from "@/components/EditorialImage";
 import { PageHeader } from "@/components/PageHeader";
 import { lineage } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
@@ -15,7 +17,7 @@ export default function LineagePage() {
         title={lineage.title}
         lead={lineage.intro}
         crumbs={[{ name: "About", path: "/about" }, { name: "Lineage and history", path: "/about/history" }]}
-        image={{ src: "/media/rinpoche/early-group-archive.jpg", alt: "Archival group portrait of Buddhist teachers and young practitioners", caption: "An archival group photograph of teachers and practitioners.", priority: true, sizes: "(max-width: 860px) calc(100vw - 40px), 34vw", aspect: "4 / 5", objectFit: "contain" }}
+        image={{ src: "/media/heritage/lineage-painting.jpg", alt: "Lineage painting of the masters of the transmission, set one above another among mountains and waterfalls", priority: true, sizes: "(max-width: 860px) calc(100vw - 40px), 34vw", aspect: "833 / 1150", objectFit: "contain", frame: false }}
       />
       <AboutNav current="/about/history" />
 
@@ -37,7 +39,8 @@ export default function LineagePage() {
       <section className="section section--band" id="researchers" aria-labelledby="researchers-title">
         <div className="container rail">
           <div className="rail__head">
-            <h2 id="researchers-title">{lineage.researchers.title}</h2>
+            <h2 id="researchers-title">{titleCase(lineage.researchers.title)}</h2>
+            <EditorialImage src="/media/rinpoche/early-group-archive.jpg" alt="Archival group portrait of Buddhist teachers and young practitioners" sizes="(max-width: 860px) calc(100vw - 40px), 30vw" aspect="4 / 5" objectFit="contain" />
           </div>
           <div className="rail__body prose">
             {lineage.researchers.paragraphs.map((text) => <p key={text}>{text}</p>)}

@@ -1,5 +1,6 @@
 "use client";
 
+import { titleCase } from "@/lib/text";
 import { useActionState } from "react";
 import { registerMember } from "@/app/membership/actions";
 import { Check, Field, FormProblems, Honeypot, SubmitButton } from "@/components/FormParts";
@@ -14,7 +15,7 @@ export function MembershipForm() {
   if (state.status === "done") {
     return (
       <div className="form-done" role="status">
-        <h3>{dokram.thanks}</h3>
+        <h3>{titleCase(dokram.thanks)}</h3>
         <dl className="facts">
           <div><dt>Member ID</dt><dd>{state.code}</dd></div>
           <div><dt>Name</dt><dd>{state.name}</dd></div>

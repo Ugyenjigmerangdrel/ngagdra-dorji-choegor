@@ -1,3 +1,4 @@
+import { titleCase } from "@/lib/text";
 import { fillSizes } from "@/lib/images";
 import { Arrow } from "@/components/Arrow";
 import Image from "next/image";
@@ -24,10 +25,10 @@ export default function SupportPage() {
         aside={
           <nav aria-label="On this page">
             <ul className="page-index">
-              <li><a href="#who-we-support">Who we support<Arrow direction="down" /></a></li>
-              <li><a href="#what-a-retreat-requires">What a retreat requires<Arrow direction="down" /></a></li>
-              <li><a href="#priority-needs">Current priority needs<Arrow direction="down" /></a></li>
-              <li><a href="#how-to-support">How to support<Arrow direction="down" /></a></li>
+              <li><a href="#who-we-support">Who We Support<Arrow direction="down" /></a></li>
+              <li><a href="#what-a-retreat-requires">What a Retreat Requires<Arrow direction="down" /></a></li>
+              <li><a href="#priority-needs">Current Priority Needs<Arrow direction="down" /></a></li>
+              <li><a href="#how-to-support">How to Support<Arrow direction="down" /></a></li>
             </ul>
           </nav>
         }
@@ -49,14 +50,14 @@ export default function SupportPage() {
       <section className="section section--band" id="what-a-retreat-requires" aria-labelledby="requires-title">
         <div className="container">
           <div className="section-head section-head--wide">
-            <h2 id="requires-title">{support.requires.title}</h2>
+            <h2 id="requires-title">{titleCase(support.requires.title)}</h2>
             <p>{support.requires.intro}</p>
           </div>
           <ul className="requires">
             {support.requires.items.map((item) => (
               <li key={item.title}>
                 <RetreatIcon name={item.icon} />
-                <h3>{item.title}</h3>
+                <h3>{titleCase(item.title)}</h3>
                 <p>{item.body}</p>
               </li>
             ))}
@@ -89,7 +90,7 @@ export default function SupportPage() {
         <Image quality={90} src="/media/events/ceremonial-offering-procession.jpg" alt="" fill sizes={fillSizes} style={{ objectFit: "cover", objectPosition: "45% 50%" }} />
         <div className="container grid closing__grid">
           <div className="closing__copy">
-            <h2 id="how-title">{support.how.title}</h2>
+            <h2 id="how-title">{titleCase(support.how.title)}</h2>
             <p className="lead">The institute determines where support is directed according to current need. Direct contribution details are not yet published on this website.</p>
           </div>
           <div className="closing__actions">

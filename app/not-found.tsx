@@ -4,7 +4,7 @@ export default function NotFound() {
   return (
     <section className="container not-found">
       <p className="eyebrow">404</p>
-      <h1>This page is not part of the current record.</h1>
+      <h1>This Page Is Not Part of the Current Record</h1>
       <p className="lead">Return to the homepage or continue through the main sections.</p>
       <div className="actions">
         <Link className="button" href="/">Return home</Link>

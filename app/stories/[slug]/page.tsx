@@ -1,3 +1,4 @@
+import { titleCase } from "@/lib/text";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { Closer } from "@/components/Closer";
@@ -74,7 +75,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
                     <Image src="/logo.svg" alt="" width={671} height={787} unoptimized />
                   </div>
                 ) : null}
-                <h2>{section.heading}</h2>
+                <h2>{titleCase(section.heading)}</h2>
                 {section.body.map((block, index) => {
                   if (typeof block === "string") return <p key={index}>{block}</p>;
                   if ("quote" in block) return <blockquote className="pull-quote" key={index}><p>{block.quote}</p></blockquote>;
@@ -97,7 +98,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
       <section className="section section--band" aria-labelledby="related-title">
         <div className="container">
           <div className="section-head section-head--wide">
-            <h2 id="related-title">Related stories</h2>
+            <h2 id="related-title">Related Stories</h2>
           </div>
           <div className="related">
             <Teaser meta="Related centre" title={article.relatedCentre.name} text={article.relatedCentre.text} href={`/centres/${article.relatedCentre.slug}`} cta="Explore centre" />

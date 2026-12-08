@@ -2,9 +2,9 @@ import Link from "next/link";
 import { Mark } from "@/components/Mark";
 
 const columns = [
-  { title: "Institute", links: [["Who we are", "/about"], ["Our founder", "/about/rinpoche"], ["Our lineage", "/about/history"], ["Our vision", "/about/heritage"], ["Our work", "/our-work"]] },
-  { title: "Network & chronicle", links: [["Centres", "/centres"], ["Events", "/events"], ["Stories", "/stories"], ["Announcements", "/announcements"], ["RSS", "/rss.xml"]] },
-  { title: "Participate", links: [["Visit", "/visit"], ["Support", "/support"], ["Donate", "/donate"], ["Membership", "/membership"], ["My membership", "/membership/account"]] },
+  { title: "Institute", links: [["Who We Are", "/about"], ["Our Founder", "/about/rinpoche"], ["Our Lineage", "/about/history"], ["Our Vision", "/about/heritage"], ["Our Work", "/our-work"]] },
+  { title: "Network & Chronicle", links: [["Centres", "/centres"], ["Events", "/events"], ["Stories", "/stories"], ["Announcements", "/announcements"], ["RSS", "/rss.xml"]] },
+  { title: "Participate", links: [["Visit", "/visit"], ["Support", "/support"], ["Donate", "/donate"], ["Membership", "/membership"], ["My Membership", "/membership/account"]] },
 ];
 
 export function Footer() {

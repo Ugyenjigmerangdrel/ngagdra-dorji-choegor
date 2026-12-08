@@ -2,6 +2,7 @@
 // Copy is reproduced as supplied. Teasers without a published article carry no link;
 // they are shown as stories in preparation rather than as dead ends.
 
+import { centres } from "@/lib/centres";
 import type { ImageRef } from "@/lib/content";
 
 export type Teaser = { title: string; text: string; meta?: string; href?: string; cta?: string };
@@ -24,7 +25,7 @@ export const featuredStory = {
   title: "The journey between retreats",
   paragraphs: [
     "A period of retreat may come to an end, but the journey of practice continues.",
-    "In 2026, monks from Tagdong, Kangpar and Jayphu gathered at Ngagdra after completing three-year retreats. Seven monks who had completed an initial three-year retreat at Kangpar went on to complete another three years of intensive practice at Larjab.",
+    "In 2026, monks from Tag-dong, Kangpar and Gyal-phu gathered at Ngagdra after completing three-year retreats. Seven monks who had completed an initial three-year retreat at Kangpar went on to complete another three years of intensive practice at Larjab.",
     "For practitioners, these moments mark not simply the completion of a period, but the beginning of another stage of practice.",
   ],
   cta: "Read the story",
@@ -98,7 +99,7 @@ export const placesSection = {
 
 export const oneMoment = {
   eyebrow: "One moment",
-  lines: ["1,800 People.", "One Teaching.", "One Gathering."],
+  lines: ["1,800 People.", "One Teaching.", "One Moment of Unity."],
   title: "Phowa at Ngagdra",
   paragraphs: [
     "In December 2025, more than 1,800 people gathered at Ngagdra for a public teaching on Drubwang Nyenjued Phowa. The gathering continued for several days and concluded with an Amitabha Empowerment.",
@@ -153,7 +154,7 @@ export const numbers = {
   eyebrow: "A tradition in numbers",
   items: [
     { value: "117", label: "Retreat practitioners", text: "Practitioners across the wider network of retreat centres." },
-    { value: "17+", label: "Places of practice", text: "Monasteries, retreat centres and places connected with the Ngagdra network are documented across the institutional record." },
+    { value: String(centres.filter((centre) => !centre.hub).length), label: "Places of practice", text: "Monasteries, retreat centres and places connected with the Ngagdra network are documented across the institutional record." },
     { value: "3 years", label: "A period of intensive retreat", text: "Three-year retreats form an important part of the practice journey at several centres." },
     { value: "6 years", label: "Long-term retreat", text: "Some practitioners undertake extended periods of retreat spanning six years and beyond." },
     { value: "2007", label: "Ngagdra Dorji Choegar", text: "The institute was established in 2007 as a permanent place for Vajrayana study and practice." },
@@ -236,7 +237,7 @@ export const articles: Article[] = [
         heading: "A journey measured in years",
         body: [
           "At Ngagdra and its retreat centres, practice takes many forms. Some practitioners undertake periods of intensive retreat lasting three years, while others continue into longer periods of practice.",
-          "In February 2026, 26 monks from Tagdong, Kangpar and Jayphu gathered at Ngagdra following the successful completion of three-year retreats. They came together before embarking on another three-year period of Six Yogas of Nāropa practice.",
+          "In February 2026, 26 monks from Tag-dong, Kangpar and Gyal-phu gathered at Ngagdra following the successful completion of three-year retreats. They came together before embarking on another three-year period of Six Yogas of Nāropa practice.",
           "Their gathering offers a glimpse into a journey in which retreat is not an isolated experience, but part of a continuing path of study, practice and dedication.",
         ],
       },

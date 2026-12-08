@@ -1,3 +1,4 @@
+import { titleCase } from "@/lib/text";
 import { Arrow } from "@/components/Arrow";
 import Link from "next/link";
 import { Chronicle } from "@/components/Chronicle";
@@ -34,9 +35,9 @@ export default async function EventsPage() {
         aside={
           <nav aria-label="On this page">
             <ul className="page-index">
-              <li><a href="#featured">Featured event<Arrow direction="down" /></a></li>
-              <li><a href="#recent">Recent events<Arrow direction="down" /></a></li>
-              <li><a href="#chronicle">Past events, year by year<Arrow direction="down" /></a></li>
+              <li><a href="#featured">Featured Event<Arrow direction="down" /></a></li>
+              <li><a href="#recent">Recent Events<Arrow direction="down" /></a></li>
+              <li><a href="#chronicle">Past Events, Year by Year<Arrow direction="down" /></a></li>
             </ul>
           </nav>
         }
@@ -44,7 +45,7 @@ export default async function EventsPage() {
 
       <section className="section section--brand" id="featured" aria-labelledby="featured-title">
         <div className="container">
-          <h2 className="eyebrow" id="featured-title">Featured event</h2>
+          <h2 className="eyebrow" id="featured-title">Featured Event</h2>
           <Link className="featured-event" href={`/events/${featuredEvent.slug}`}>
             <div className="featured-event__when">
               <time dateTime={featuredEvent.date}>{featuredEvent.dateLabel}</time>
@@ -52,7 +53,7 @@ export default async function EventsPage() {
               <span className="status">{eventStatus(featuredEvent)}</span>
             </div>
             <div className="featured-event__copy">
-              <h3>{featuredEvent.title}</h3>
+              <h3>{titleCase(featuredEvent.title)}</h3>
               {featuredEvent.summary.map((text) => <p key={text}>{text}</p>)}
               <span className="cue">View event<Arrow /></span>
             </div>
@@ -63,7 +64,7 @@ export default async function EventsPage() {
       <section className="section" id="recent" aria-labelledby="recent-title">
         <div className="container rail">
           <div className="rail__head">
-            <h2 id="recent-title">Recent events</h2>
+            <h2 id="recent-title">Recent Events</h2>
           </div>
           <ol className="rail__body event-list">
             {recent.map((event) => (
@@ -71,7 +72,7 @@ export default async function EventsPage() {
                 <Link href={`/events/${event.slug}`}>
                   <time dateTime={event.date}>{event.dateLabel}</time>
                   <span className="event-list__label">{event.label}</span>
-                  <strong>{event.title}</strong>
+                  <strong>{titleCase(event.title)}</strong>
                   {event.summary[0] ? <span className="event-list__text">{event.summary[0]}</span> : null}
                   <span className="cue">View event<Arrow /></span>
                 </Link>
@@ -86,7 +87,7 @@ export default async function EventsPage() {
       <section className="section" id="chronicle" aria-labelledby="chronicle-title">
         <div className="container">
           <div className="section-head section-head--wide">
-            <h2 id="chronicle-title">{pastEventsIntro.title}</h2>
+            <h2 id="chronicle-title">{titleCase(pastEventsIntro.title)}</h2>
             <p>{pastEventsIntro.intro}</p>
           </div>
           <Chronicle />

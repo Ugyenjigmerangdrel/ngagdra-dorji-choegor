@@ -1,3 +1,4 @@
+import { titleCase } from "@/lib/text";
 import { Arrow } from "@/components/Arrow";
 import Link from "next/link";
 import { StoryBlocks } from "@/components/Editorial";
@@ -17,7 +18,7 @@ function Entry({ entry, year }: { entry: ChronicleEntry; year: string }) {
     <article className="chronicle__entry" id={`entry-${entry.id}`}>
       <time>{entry.date} {year.length === 4 ? year : ""}</time>
       <div className="chronicle__body">
-        {entry.title || event ? <h4>{entry.title ?? event?.title}</h4> : null}
+        {entry.title || event ? <h4>{titleCase(entry.title ?? event?.title ?? "")}</h4> : null}
         {highlight ? <p className="chronicle__standfirst">{highlight.summary[0]}</p> : null}
         {long ? (
           <>

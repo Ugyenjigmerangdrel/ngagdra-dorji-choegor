@@ -17,7 +17,7 @@ export const sentences = (text: string) => text.match(/[^.]+\./g)?.map((part) =>
 
 export const home = {
   hero: {
-    title: "A living lineage. A path of practice. A tradition carried forward.",
+    title: "A Living Lineage. A Path of Practice. A Tradition Carried Forward.",
     intro:
       "Ngagdra Dorji Choegar is a centre for the study, practice and preservation of Vajrayana teachings in Bhutan. Rooted in a lineage of masters and practitioners, Ngagdra brings together learning, meditation and retreat — helping a living tradition continue through practice and transmission.",
     actions: [
@@ -27,11 +27,11 @@ export const home = {
   },
   introduction: {
     eyebrow: "Introduction",
-    title: "Where teachings become practice.",
+    title: "Where Teachings Become Practice",
     paragraphs: [
       "For generations, the Vajrayana tradition has been carried forward not only through texts and teachings, but through the people who study them, practice them and pass them on.",
       "Ngagdra Dorji Choegar, based in Kurizampa, Mongar, is part of this continuing tradition. Its work brings together Buddhist study, meditation, retreat and the preservation of teachings and practices rooted in the lineage of great masters.",
-      "From the institute to retreat centres across eastern Bhutan, Ngagdra is part of a wider effort to create places where teachings can be learned, practiced and lived.",
+      "From the institute to retreat centres across eastern Bhutan, Ngagdra is part of a wider effort to create places where teachings can be learned, practised and lived.",
     ],
     action: { label: "Discover the institute", href: "/about#the-institute" },
   },
@@ -47,7 +47,7 @@ export const home = {
 
 export const networkAtAGlance = {
   eyebrow: "The Ngagdra network at a glance",
-  title: "117 people are practising.",
+  title: "117 Practitioners in Retreat",
   intro: "Across ten retreat centres in eastern Bhutan, practitioners have created communities dedicated to meditation and sustained practice.",
   stats: [
     { value: "10", label: "retreat centres" },
@@ -62,7 +62,7 @@ export const networkAtAGlance = {
 /* About ----------------------------------------------------------------- */
 
 export const about = {
-  title: "A living lineage. A path of practice. A tradition carried forward.",
+  title: "A Living Lineage. A Path of Practice. A Tradition Carried Forward.",
   intro:
     "Ngagdra Dorji Choegar is a centre for the study, practice and preservation of Vajrayana teachings, rooted in an unbroken lineage of teachers and practitioners and continuing through study, meditation and retreat in Bhutan.",
   indexTitle: "A tradition carried through generations",
@@ -70,15 +70,15 @@ export const about = {
     { label: "Who we are", href: "/about#the-institute" },
     { label: "Our lineage", href: "/about/history" },
     { label: "Our vision", href: "/about/heritage" },
-    { label: "Founder and Spiritual Head", href: "/about/rinpoche" },
+    { label: "Our Founder and Spiritual Head", href: "/about/rinpoche" },
     { label: "Ngagdra today", href: "/about/milestones#today" },
   ],
   institute: {
     title: "The institute",
     paragraphs: [
-      "Before Ngagdra Dorji Choegar existed, monks preparing for retreat had nowhere fixed to turn. Each year for eighteen years, fifteen to twenty-five of them would gather at various locations for a few months at a time to receive empowerments and transmissions from Rinpoche, a demanding, unsettled way to prepare for a life of meditation.",
+      "Before Ngagdra Dorji Choegar was established, monks preparing for retreat had no permanent place to receive the necessary teachings and guidance. Each year for eighteen years, fifteen to twenty-five of them would gather at various locations for a few months at a time to receive empowerments and transmissions from Rinpoche, a demanding, unsettled way to prepare for a life of meditation.",
       "Ngagdra Dorji Choegar was founded on 26 April 2007 to solve that problem: a single, permanent home for the teachings, empowerments, and training that practitioners need before entering retreat. Built above the Kurichu River near the Kurizampa bridge in Mongar, it is today the only Ngagdra institute in the world reviving a tradition first established over 400 years ago in Tibet by Kuenkhen Pema Karpo.",
-      "At the institute, monks study mandala drawing, astrology, and Vajrayana philosophy, and practice visualization, contemplation, and oral transmission: a complete curriculum that prepares them for three to nine years of meditation. Nearly two hundred monks are currently enrolled, and the institute also serves practitioners returning from completed retreats for further instruction before their next stage of practice. It anchors and supports more than eleven retreat centres across Eastern Bhutan.",
+      "At the institute, monks study mandala drawing, astrology, and Vajrayana philosophy, and practice visualization, contemplation, and oral transmission: a complete curriculum that prepares them for three to nine years of meditation. Nearly 200 monks are currently enrolled at the institute, which also serves practitioners returning from completed retreats for further instruction before their next stage of practice. It anchors and supports more than eleven retreat centres across Eastern Bhutan.",
     ],
   },
 };
@@ -93,7 +93,7 @@ export const rinpoche = {
     {
       id: "early-life",
       title: "Early life and training",
-      body: "Rinpoche was born in 1953 in Tashi Yangtse, Eastern Bhutan, and lost both parents while still a young child, growing up amid hardship and uncertainty. At age nine, he was recognized by Drubwang Lama Sonam Zangpo (1888–1982) as the reincarnation of Thrulzhig Gyeltshen Marpo (1874–1950), a great Dzogchen master and direct disciple of Togden Shakya Shri, and was formally enthroned in Lhuentse. At twelve, together with Trulku Jigme Choeda — now His Holiness the Je Khenpo of Bhutan — he was introduced to H.E. the First Drukpa Thuksey Rinpoche at Druk Thupten Sangag Choling monastery in Darjeeling, where he trained in Sutra and Mantra for ten years, receiving extensive teachings from Thuksey Rinpoche and Khenpo Noryang. At nineteen, he was appointed Dorji Lopen there by Thuksey Rinpoche himself.",
+      body: "Rinpoche was born in 1953 in Trashiyangtse, Eastern Bhutan, and lost both parents while still a young child, growing up amid hardship and uncertainty. At age nine, he was recognized by Drubwang Lama Sonam Zangpo (1888–1982) as the reincarnation of Thrulzhig Gyeltshen Marpo (1874–1950), a great Dzogchen master and direct disciple of Togden Shakya Shri, and was formally enthroned in Lhuentse. At twelve, together with Trulku Jigme Choeda — now His Holiness the Je Khenpo of Bhutan — he was introduced to H.E. the First Drukpa Thuksey Rinpoche at Druk Thupten Sangag Choling monastery in Darjeeling, where he trained in Sutra and Mantra for ten years, receiving extensive teachings from Thuksey Rinpoche and Khenpo Noryang. At nineteen, he was appointed Dorji Lopen there by Thuksey Rinpoche himself.",
     },
     {
       id: "teaching-and-retreat",
@@ -103,7 +103,7 @@ export const rinpoche = {
     {
       id: "eastern-bhutan",
       title: "Work across Eastern Bhutan",
-      body: "From age thirty-four, as prophesied by his guru and at the request of local communities, Rinpoche began his Dharma activities at Kangpar Lamai Goenpa in Tashigang. He has since become a well-known supporter of the Rimay tradition — a non-sectarian approach that safeguards each lineage's distinct teachings against the threat of sectarian decline. Over the decades, he has constructed or renovated more than fifteen retreat centres, seven monasteries, and a nunnery across Eastern Bhutan, some government-funded but most supported and overseen by Rinpoche himself. He has consistently advocated equal opportunity and treatment for monks and nuns alike. In recognition of his service, Rinpoche was conferred the title of Yogic Daken, “The Great Illuminator of the Sacred Buddhist Doctrine of Bhutan” by the 70th Je Khenpo in 2009, the first time such an honor had been given to anyone in Bhutan.",
+      body: "From age thirty-four, as prophesied by his guru and at the request of local communities, Rinpoche began his Dharma activities at Kangpar Lamai Goenpa in Trashigang. He has since become a well-known supporter of the Rimay tradition — a non-sectarian approach that safeguards each lineage's distinct teachings against the threat of sectarian decline. Over the decades, he has constructed or renovated more than fifteen retreat centres, seven monasteries, and a nunnery across Eastern Bhutan, some government-funded but most supported and overseen by Rinpoche himself. He has consistently advocated equal opportunity and treatment for monks and nuns alike. In recognition of his service, Rinpoche was conferred the title of Yogic Daken, “The Great Illuminator of the Sacred Buddhist Doctrine of Bhutan” by the 70th Je Khenpo in 2009, the first time such an honor had been given to anyone in Bhutan.",
     },
     {
       id: "ngagdra",
@@ -153,7 +153,7 @@ export const heritage = {
       id: "teachings-and-texts",
       title: "Teachings & texts",
       paragraphs: [
-        "Some of the most profound teachings of the Drukpa Kagyud and Nyingma lineages nearly didn't survive. Passed down for generations by word of mouth, cycles like the Gayjor Duenpa Drogoen Tsangpa Gyare's Aspiration for the Seven Qualities of Virtuous Practice and the Guru Dewa teachings of Drubwang Shakya Shri's lineage were slipping toward extinction, with fewer and fewer people left who knew them. Rinpoche sought them out, practiced them, and wrote supplementary commentaries — including a full practice manual for Guru Dewa so they could be taught properly again. A few senior monks and nuns have since completed these teachings during an intensive seven-month retreat.",
+        "Some of the most profound teachings of the Drukpa Kagyud and Nyingma lineages nearly didn't survive. Passed down for generations by word of mouth, cycles like the Gayjor Duenpa Drogoen Tsangpa Gyare's Aspiration for the Seven Qualities of Virtuous Practice and the Guru Dewa teachings of Drubwang Shakya Shri's lineage were slipping toward extinction, with fewer and fewer people left who knew them. Rinpoche sought them out, practised them, and wrote supplementary commentaries — including a full practice manual for Guru Dewa so they could be taught properly again. A few senior monks and nuns have since completed these teachings during an intensive seven-month retreat.",
         "At the special command of His Majesty the Druk Gyalpo, Jigme Khesar Namgyel Wangchuck, Rinpoche also reintroduced Drubwang Shakya Shri's secret mind treasure teachings, including the Drubwang Nyengyued Phowa practice and the Soenjang — a life-purification ritual believed to lighten karma, extend life, and prepare the mind for a peaceful death. It is now held every year at Ngagdra Dorji Choegar, open to the public.",
       ],
     },
@@ -168,8 +168,8 @@ export const heritage = {
       id: "practice-traditions",
       title: "Practice traditions",
       paragraphs: [
-        "At the heart of it all is retreat itself — three years, six years, nine years, sometimes longer, spent largely in silence. Rinpoche has long insisted that monks and nuns walk the same path on equal footing: nuns now undertake the same nine-year meditation programs as monks, and a few senior nuns have gone on to complete twelve years in retreat, some now practicing alone in the mountains and at cremation grounds, following the ancient custom of solitary wandering meditation.",
-        "It is, by any measure, one of the most disciplined and complete retreat traditions still practiced in the Himalayan region today.",
+        "At the heart of it all is retreat itself — three years, six years, nine years, sometimes longer, spent largely in silence. Rinpoche has long insisted that monks and nuns walk the same path on equal footing: nuns now undertake the same nine-year meditation programs as monks, and a few senior nuns have gone on to complete twelve years in retreat, some now practising alone in the mountains and at cremation grounds, following the ancient custom of solitary wandering meditation.",
+        "It is, by any measure, one of the most disciplined and complete retreat traditions still practised in the Himalayan region today.",
       ],
     },
   ],
@@ -205,7 +205,7 @@ export const milestones = {
     {
       id: "today",
       label: "Today",
-      body: "Nearly two hundred monks now study at the institute, and its reach extends well beyond its own walls, supporting and uplifting more than eleven retreat centres across Eastern Bhutan. It remains one of the last major projects Rinpoche has personally overseen, and, by his own account, one close to his heart.",
+      body: "Nearly 200 monks now study at the institute, and its reach extends well beyond its own walls, supporting and uplifting more than eleven retreat centres across Eastern Bhutan. It remains one of the last major projects Rinpoche has personally overseen, and, by his own account, one close to his heart.",
     },
   ],
 };
@@ -223,7 +223,7 @@ export const ourWork = {
     {
       slug: "vajrayana-education",
       title: "Vajrayana education",
-      body: "Before any student enters retreat, they spend years at the institute mastering what they'll need once they're alone with the practice. Lessons cover mandala drawing, astrology, and Vajrayana philosophy, alongside training in visualization, contemplation, and oral transmission — the full body of knowledge a practitioner needs before three, six, or nine years of solitary meditation can safely begin. Nearly two hundred monks are currently working through this curriculum.",
+      body: "Before any student enters retreat, they spend years at the institute mastering what they will need once they're alone with the practice. Lessons cover mandala drawing, astrology, and Vajrayana philosophy, alongside training in visualization, contemplation, and oral transmission — the full body of knowledge a practitioner needs before beginning three, six or nine year periods of solitary meditation. Nearly 200 monks are currently working through this curriculum.",
       image: { src: "/media/education/ngagdra-monks.jpg", alt: "Young monks of Ngagdra Dorji Choegar standing together in ceremonial scarves", objectPosition: "50% 40%" },
     },
     {
@@ -247,7 +247,7 @@ export const ourWork = {
     {
       slug: "community-public-practice",
       title: "Community & public practice",
-      body: "The institute's work doesn't stop at its own walls. At the special command of His Majesty the King, Rinpoche reintroduced the Soenjang — a life-purification ritual believed to lighten karma and prepare the mind for a peaceful death — now held annually at Ngagdra Dorji Choegar and open to the public. It's a reminder that everything studied and practiced here eventually flows back outward, to the communities the institute exists to serve.",
+      body: "The institute's work extends beyond its own walls. At the special command of His Majesty the King, Rinpoche reintroduced the Soenjang — a life-purification ritual believed to lighten karma and prepare the mind for a peaceful death — now held annually at Ngagdra Dorji Choegar and open to the public. It's a reminder that everything studied and practised here eventually flows back outward, to the communities the institute exists to serve.",
       image: { src: "/media/community/public-blessing.jpg", alt: "H.E. Gyeltshen Trulku Rinpoche moving through a seated crowd during a public blessing", objectPosition: "43% 45%" },
     },
   ] satisfies WorkArea[],

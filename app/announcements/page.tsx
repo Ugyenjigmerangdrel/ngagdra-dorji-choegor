@@ -1,3 +1,4 @@
+import { titleCase } from "@/lib/text";
 import { PageHeader } from "@/components/PageHeader";
 import { bhutanDate, dateLabel, getAnnouncements } from "@/lib/cms";
 import { pageMetadata } from "@/lib/seo";
@@ -32,7 +33,7 @@ export default async function AnnouncementsPage() {
                   <article className="chronicle__entry chronicle__entry--page" id={item.slug} key={item.slug}>
                     <time dateTime={date}>{dateLabel(date)}</time>
                     <div className="chronicle__body">
-                      <h3>{item.title}</h3>
+                      <h3>{titleCase(item.title)}</h3>
                       {item.pinned ? <p className="eyebrow announcement__pin">Pinned</p> : null}
                       {item.excerpt ? <p>{item.excerpt}</p> : null}
                       {item.html.trim() ? <div className="cms-body" dangerouslySetInnerHTML={{ __html: item.html }} /> : null}

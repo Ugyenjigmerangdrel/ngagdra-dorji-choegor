@@ -52,7 +52,7 @@ export default function AboutPage() {
             className="feature__media feature__media--portrait"
           />
           <div className="feature__copy">
-            <SectionHead eyebrow="Founder and Spiritual Head" title={rinpoche.name} intro={rinpoche.intro} action={{ label: "Read the biography", href: "/about/rinpoche" }} />
+            <SectionHead eyebrow="Our Founder and Spiritual Head" title={rinpoche.name} intro={rinpoche.intro} action={{ label: "Read the biography", href: "/about/rinpoche" }} />
           </div>
         </div>
       </section>

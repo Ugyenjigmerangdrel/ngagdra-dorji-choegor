@@ -1,3 +1,4 @@
+import { titleCase } from "@/lib/text";
 import { AboutNav, AboutPager } from "@/components/AboutNav";
 import { EditorialImage } from "@/components/EditorialImage";
 import { TextLink } from "@/components/Editorial";
@@ -16,11 +17,11 @@ const figures: Record<string, { src: string; alt: string; caption: string; aspec
 };
 
 export default function RinpochePage() {
-  const person = { "@context": "https://schema.org", "@type": "Person", name: rinpoche.name, alternateName: "Drub-La Kuenzang Tenpai Gyeltshen", birthDate: "1953", birthPlace: "Tashi Yangtse, Bhutan", description: rinpoche.intro, affiliation: { "@id": `${site.url}/#organization` }, url: `${site.url}/about/rinpoche` };
+  const person = { "@context": "https://schema.org", "@type": "Person", name: rinpoche.name, alternateName: "Drub-La Kuenzang Tenpai Gyeltshen", birthDate: "1953", birthPlace: "Trashiyangtse, Bhutan", description: rinpoche.intro, affiliation: { "@id": `${site.url}/#organization` }, url: `${site.url}/about/rinpoche` };
   return (
     <>
       <PageHeader
-        eyebrow="Founder and Spiritual Head"
+        eyebrow="Our Founder and Spiritual Head"
         title={rinpoche.name}
         lead={rinpoche.intro}
         crumbs={[{ name: "About", path: "/about" }, { name: "H.E. Gyeltshen Trulku Rinpoche", path: "/about/rinpoche" }]}
@@ -33,7 +34,7 @@ export default function RinpochePage() {
           <section className={`section${index % 2 ? " section--band" : index ? " section--rule" : ""}`} id={section.id} key={section.id} aria-labelledby={`${section.id}-title`}>
             <div className="container rail">
               <div className="rail__head">
-                <h2 id={`${section.id}-title`}>{section.title}</h2>
+                <h2 id={`${section.id}-title`}>{titleCase(section.title)}</h2>
                 {figure ? <EditorialImage {...figure} sizes="(max-width: 860px) calc(100vw - 40px), 30vw" className="rail__figure" /> : null}
               </div>
               <div className="rail__body prose">

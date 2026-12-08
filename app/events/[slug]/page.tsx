@@ -1,3 +1,4 @@
+import { titleCase } from "@/lib/text";
 import { notFound } from "next/navigation";
 import { Closer } from "@/components/Closer";
 import { StoryBlocks, TextLink } from "@/components/Editorial";
@@ -82,14 +83,14 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
       <section className="section">
         <div className="container rail">
           <div className="rail__head">
-            <h2>From the chronicle</h2>
+            <h2>From the Chronicle</h2>
           </div>
           <div className="rail__body">
             {entries.map((entry) => (
               <article className="chronicle__entry chronicle__entry--page" key={entry.id}>
                 <time>{entry.date} {entry.year.length === 4 ? entry.year : ""}</time>
                 <div className="chronicle__body">
-                  {entry.title ? <h3>{entry.title}</h3> : null}
+                  {entry.title ? <h3>{titleCase(entry.title)}</h3> : null}
                   <StoryBlocks blocks={entry.body} />
                 </div>
               </article>

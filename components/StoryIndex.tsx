@@ -1,5 +1,6 @@
 "use client";
 
+import { titleCase } from "@/lib/text";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
@@ -35,7 +36,7 @@ function StoryIndexView({ stories, categories, active, onChoose }: Props & { act
       </div>
       {intro ? (
         <div className="story-index__intro">
-          <h3>{intro.title}</h3>
+          <h3>{titleCase(intro.title)}</h3>
           <p>{intro.text}</p>
         </div>
       ) : null}
@@ -54,7 +55,7 @@ function StoryIndexView({ stories, categories, active, onChoose }: Props & { act
                   />
                   <span className="story-card__copy">
                     <span className="story-index__meta">{story.category} · {story.year}</span>
-                    <strong>{story.title}</strong>
+                    <strong>{titleCase(story.title)}</strong>
                     <span className="story-card__text">{story.text}</span>
                     <span className="cue">Read the story<Arrow /></span>
                   </span>
@@ -69,7 +70,7 @@ function StoryIndexView({ stories, categories, active, onChoose }: Props & { act
               <li key={story.title}>
                 <Link href={story.href!}>
                   <span className="story-index__meta">{story.category} · {story.year}</span>
-                  <strong>{story.title}</strong>
+                  <strong>{titleCase(story.title)}</strong>
                   <span className="story-index__text">{story.text}</span>
                   <span className="cue">Read the story<Arrow /></span>
                 </Link>

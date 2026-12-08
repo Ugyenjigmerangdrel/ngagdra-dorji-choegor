@@ -1,3 +1,4 @@
+import { titleCase } from "@/lib/text";
 import { fillSizes } from "@/lib/images";
 import { Arrow } from "@/components/Arrow";
 import Image from "next/image";
@@ -57,7 +58,7 @@ export default function HomePage() {
         <div className="container grid">
           <div className="home-intro__head">
             <p className="eyebrow">{home.introduction.eyebrow}</p>
-            <h2 id="intro-title">{home.introduction.title}</h2>
+            <h2 id="intro-title">{titleCase(home.introduction.title)}</h2>
           </div>
           <div className="home-intro__body">
             {home.introduction.paragraphs.map((text) => <p key={text}>{text}</p>)}
@@ -72,7 +73,7 @@ export default function HomePage() {
           {home.pillars.map((pillar, index) => (
             <li key={pillar.title}>
               <span className="index">{String(index + 1).padStart(2, "0")}</span>
-              <h3>{pillar.title}</h3>
+              <h3>{titleCase(pillar.title)}</h3>
               <p>{pillar.body}</p>
             </li>
           ))}
@@ -86,7 +87,7 @@ export default function HomePage() {
         <div className="container">
           <div className="home-network__head">
             <p className="eyebrow">{networkAtAGlance.eyebrow}</p>
-            <h2 id="network-title">{networkAtAGlance.title}</h2>
+            <h2 id="network-title">{titleCase(networkAtAGlance.title)}</h2>
             <p>{networkAtAGlance.intro}</p>
           </div>
           <dl className="home-figures">
@@ -113,7 +114,7 @@ export default function HomePage() {
           <Image quality={90} src="/media/rinpoche/with-nuns.jpg" alt="H.E. Gyeltshen Trulku Rinpoche seated with a group of nuns outside a building" fill sizes="(max-width: 860px) 100vw, 120vw" style={{ objectFit: "cover", objectPosition: "50% 40%" }} />
         </figure>
         <div className="home-split__copy">
-          <p className="eyebrow">Founder and Spiritual Head</p>
+          <p className="eyebrow">Our Founder and Spiritual Head</p>
           <h2 id="founder-title">{rinpoche.name}</h2>
           <p>{rinpoche.intro}</p>
           <TextLink href="/about/rinpoche">Read the biography</TextLink>
@@ -127,7 +128,7 @@ export default function HomePage() {
           <div className="rail__head">
             <div className="section-head">
               <p className="eyebrow">The living chronicle</p>
-              <h2 id="chronicle-title">Teachings, ceremonies and gatherings.</h2>
+              <h2 id="chronicle-title">Teachings, Ceremonies and Gatherings</h2>
               <TextLink href="/events">Explore the chronicle</TextLink>
             </div>
           </div>
@@ -137,7 +138,7 @@ export default function HomePage() {
                 <Link href={`/events/${event.slug}`}>
                   <time>{event.dateLabel}</time>
                   <span className="event-list__label">{event.label}</span>
-                  <strong>{event.title}</strong>
+                  <strong>{titleCase(event.title)}</strong>
                   <span className="event-list__text">{event.summary[0]}</span>
                   <span className="cue">View event<Arrow /></span>
                 </Link>
@@ -153,7 +154,7 @@ export default function HomePage() {
         <div className="container">
           <div className="home-story__card">
             <p className="eyebrow">Featured story · {featuredStory.meta}</p>
-            <h2 id="story-title">{featuredStory.title}</h2>
+            <h2 id="story-title">{titleCase(featuredStory.title)}</h2>
             {featuredStory.paragraphs.map((text) => <p key={text}>{text}</p>)}
             <TextLink href={`/stories/${featuredStory.slug}`}>{featuredStory.cta}</TextLink>
           </div>
@@ -164,7 +165,7 @@ export default function HomePage() {
         <Image quality={90} src="/media/centres/gawa-mani-chorten-construction.jpg" alt="" fill sizes={fillSizes} style={{ objectFit: "cover", objectPosition: "50% 55%" }} />
         <div className="container grid closing__grid">
           <div className="closing__copy">
-            <h2>{support.title}</h2>
+            <h2>{titleCase(support.title)}</h2>
             <p className="lead">{support.lead}</p>
           </div>
           <div className="closing__actions">

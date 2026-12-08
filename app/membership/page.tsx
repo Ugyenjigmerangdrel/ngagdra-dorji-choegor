@@ -1,3 +1,4 @@
+import { titleCase } from "@/lib/text";
 import { Arrow } from "@/components/Arrow";
 import { SectionHead, TextLink } from "@/components/Editorial";
 import { MembershipForm } from "@/components/MembershipForm";
@@ -24,9 +25,9 @@ export default function MembershipPage() {
         aside={
           <nav aria-label="On this page">
             <ul className="page-index">
-              <li><a href="#benefits">{dokram.benefits.title}<Arrow direction="down" /></a></li>
-              <li><a href="#register">Member registration<Arrow direction="down" /></a></li>
-              <li><a href="#mbob">Automatic donations through mBoB<Arrow direction="down" /></a></li>
+              <li><a href="#benefits">{titleCase(dokram.benefits.title)}<Arrow direction="down" /></a></li>
+              <li><a href="#register">Member Registration<Arrow direction="down" /></a></li>
+              <li><a href="#mbob">Automatic Donations Through mBoB<Arrow direction="down" /></a></li>
               <li><a href="#contacts">Contacts<Arrow direction="down" /></a></li>
             </ul>
           </nav>
@@ -56,7 +57,7 @@ export default function MembershipPage() {
           <ul className="rail__body needs">
             {dokram.benefits.items.map((item) => (
               <li className="needs__row" key={item.title}>
-                <strong>{item.title}</strong>
+                <strong>{titleCase(item.title)}</strong>
                 <p>{item.body}</p>
               </li>
             ))}
@@ -83,7 +84,7 @@ export default function MembershipPage() {
           <div className="rail__body prose">
             {mbob.steps.map((step) => (
               <div className="prose__group" key={step.title}>
-                <h3>{step.title}</h3>
+                <h3>{titleCase(step.title)}</h3>
                 {"items" in step && step.items ? <ul>{step.items.map((item) => <li key={item}>{item}</li>)}</ul> : null}
                 {"text" in step && step.text ? step.text.map((text) => <p key={text}>{text}</p>) : null}
               </div>

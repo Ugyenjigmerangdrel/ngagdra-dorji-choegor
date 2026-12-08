@@ -1,3 +1,4 @@
+import { titleCase } from "@/lib/text";
 import { notFound } from "next/navigation";
 import { Closer } from "@/components/Closer";
 import { StoryBlocks, TextLink } from "@/components/Editorial";
@@ -47,7 +48,7 @@ export default async function CentrePage({ params }: { params: Promise<{ slug: s
       <section className="section">
         <div className="container rail">
           <aside className="rail__head" aria-label="In brief">
-            <h2 className="brief__title">In brief</h2>
+            <h2 className="brief__title">In Brief</h2>
             <dl className="facts facts--compact">
               <div><dt>Type</dt><dd>{centre.type}</dd></div>
               <div><dt>Location</dt><dd>{centre.place}</dd></div>
@@ -61,7 +62,7 @@ export default async function CentrePage({ params }: { params: Promise<{ slug: s
           <article className="rail__body prose story" aria-label={centre.story.title}>
             {centre.story.sections.map((section, sectionIndex) => (
               <section key={section.heading ?? sectionIndex}>
-                {section.heading ? <h2>{section.heading}</h2> : null}
+                {section.heading ? <h2>{titleCase(section.heading)}</h2> : null}
                 <StoryBlocks blocks={section.body} />
               </section>
             ))}

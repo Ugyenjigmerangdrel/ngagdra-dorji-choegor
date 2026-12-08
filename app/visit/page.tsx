@@ -1,3 +1,4 @@
+import { titleCase } from "@/lib/text";
 import { Arrow } from "@/components/Arrow";
 import Link from "next/link";
 import { SectionHead } from "@/components/Editorial";
@@ -41,7 +42,7 @@ export default function VisitPage() {
               <li key={title}>
                 <div className="needs__row">
                   <span className="index">{String(index + 1).padStart(2, "0")}</span>
-                  <strong>{title}</strong>
+                  <strong>{titleCase(title)}</strong>
                   <p>{body}</p>
                 </div>
               </li>

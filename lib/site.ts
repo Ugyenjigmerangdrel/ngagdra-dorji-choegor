@@ -13,18 +13,18 @@ export const contactPending = "Contact details for the institute are being confi
 
 export type NavItem = { href: string; label: string; children?: { href: string; label: string }[] };
 
-// "About" opens a submenu of its chapters (labels as in components/AboutNav.tsx), "Our work" and "Visit".
+// "About" opens a submenu of its chapters (labels as in components/AboutNav.tsx), "Our Work" and "Visit".
 export const primaryNav: NavItem[] = [
   {
     href: "/about",
     label: "About",
     children: [
-      { href: "/about", label: "Who we are" },
-      { href: "/about/rinpoche", label: "Our founder" },
-      { href: "/about/history", label: "Our lineage" },
-      { href: "/about/heritage", label: "Our vision" },
+      { href: "/about", label: "Who We Are" },
+      { href: "/about/rinpoche", label: "Our Founder" },
+      { href: "/about/history", label: "Our Lineage" },
+      { href: "/about/heritage", label: "Our Vision" },
       { href: "/about/milestones", label: "Milestones" },
-      { href: "/our-work", label: "Our work" },
+      { href: "/our-work", label: "Our Work" },
       { href: "/visit", label: "Visit" },
     ],
   },
@@ -37,6 +37,6 @@ export const primaryNav: NavItem[] = [
 
 /** The two actions the header always shows as buttons; the last one is the filled, primary button. */
 export const navActions = [
-  { href: "/membership", label: "Become a member" },
+  { href: "/membership", label: "Become a Member" },
   { href: "/donate", label: "Donate" },
 ];

@@ -1,3 +1,4 @@
+import { titleCase } from "@/lib/text";
 import { fillSizes } from "@/lib/images";
 import Image from "next/image";
 import Link from "next/link";
@@ -24,10 +25,10 @@ export function Closer({ ariaLabel, href, label, title, cta, image, back }: Clos
       {image ? <Image quality={90} src={image.src} alt="" fill sizes={fillSizes} style={{ objectFit: "cover", objectPosition: image.objectPosition ?? "50% 50%" }} /> : null}
       <Link href={href} className="closer__link">
         {label ? <span className="eyebrow">{label}</span> : null}
-        <span className="closer__title">{title}</span>
+        <span className="closer__title">{titleCase(title)}</span>
         <span className="button button--light">{cta}<Arrow /></span>
       </Link>
-      {back ? <Link href={back.href} className="closer__back"><span>{back.label}</span>{back.title}</Link> : null}
+      {back ? <Link href={back.href} className="closer__back"><span>{back.label}</span>{titleCase(back.title)}</Link> : null}
     </nav>
   );
 }

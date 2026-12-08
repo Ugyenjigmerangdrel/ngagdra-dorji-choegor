@@ -1,3 +1,4 @@
+import { titleCase } from "@/lib/text";
 import Link from "next/link";
 import { breadcrumbJsonLd, jsonLd } from "@/lib/seo";
 
@@ -12,7 +13,7 @@ export function Breadcrumbs({ items }: { items: Crumb[] }) {
         <ol>
           {trail.map((item, index) => (
             <li key={item.path}>
-              {index === trail.length - 1 ? <span aria-current="page">{item.name}</span> : <Link href={item.path}>{item.name}</Link>}
+              {index === trail.length - 1 ? <span aria-current="page">{titleCase(item.name)}</span> : <Link href={item.path}>{titleCase(item.name)}</Link>}
             </li>
           ))}
         </ol>

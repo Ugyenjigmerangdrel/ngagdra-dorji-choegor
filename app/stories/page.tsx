@@ -1,3 +1,4 @@
+import { titleCase } from "@/lib/text";
 import { Arrow } from "@/components/Arrow";
 import Link from "next/link";
 import { Suspense } from "react";
@@ -47,7 +48,7 @@ export default async function StoriesPage() {
         <div className="container rail">
           <div className="rail__head">
             <p className="eyebrow">Featured story · {featuredStory.meta}</p>
-            <h2 id="featured-title">{featuredStory.title}</h2>
+            <h2 id="featured-title">{titleCase(featuredStory.title)}</h2>
           </div>
           <div className="rail__body prose prose--lead">
             {featuredStory.paragraphs.map((text) => <p key={text}>{text}</p>)}
@@ -72,7 +73,7 @@ export default async function StoriesPage() {
         <div className="container">
           <div className="section-head section-head--wide">
             <p className="eyebrow">{traditionJourney.eyebrow}</p>
-            <h2 id="journey-title">{traditionJourney.title}</h2>
+            <h2 id="journey-title">{titleCase(traditionJourney.title)}</h2>
             <p>{traditionJourney.intro}</p>
           </div>
           <Steps steps={traditionJourney.steps} label={traditionJourney.title} />
@@ -102,7 +103,7 @@ export default async function StoriesPage() {
           </p>
           <div className="moment__copy">
             <p className="eyebrow">{oneMoment.eyebrow}</p>
-            <h3 id="moment-title">{oneMoment.title}</h3>
+            <h3 id="moment-title">{titleCase(oneMoment.title)}</h3>
             {oneMoment.paragraphs.map((text) => <p key={text}>{text}</p>)}
             <TextLink href={oneMoment.action.href}>{oneMoment.action.label}</TextLink>
           </div>
@@ -154,7 +155,7 @@ export default async function StoriesPage() {
               <li key={item.year}>
                 <Link href={item.href}>
                   <time>{item.year}</time>
-                  <strong>{item.title}</strong>
+                  <strong>{titleCase(item.title)}</strong>
                   <span className="event-list__text">{item.text}</span>
                 </Link>
               </li>
@@ -166,7 +167,7 @@ export default async function StoriesPage() {
       <section className="section section--band" id="latest" aria-labelledby="latest-title">
         <div className="container">
           <div className="section-head section-head--wide">
-            <h2 id="latest-title">Latest stories</h2>
+            <h2 id="latest-title">Latest Stories</h2>
           </div>
           <Suspense fallback={<StoryIndexFallback stories={stories} categories={storyCategories} />}>
             <StoryIndex stories={stories} categories={storyCategories} />

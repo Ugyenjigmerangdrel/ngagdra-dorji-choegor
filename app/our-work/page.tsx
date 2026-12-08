@@ -1,3 +1,4 @@
+import { titleCase } from "@/lib/text";
 import { Arrow } from "@/components/Arrow";
 import { EditorialImage } from "@/components/EditorialImage";
 import { Steps } from "@/components/Editorial";
@@ -19,7 +20,7 @@ export default function OurWorkPage() {
         aside={
           <nav aria-label="Areas of work">
             <ul className="page-index">
-              {ourWork.areas.map((area) => <li key={area.slug}><a href={`#${area.slug}`}>{area.title}<Arrow direction="down" /></a></li>)}
+              {ourWork.areas.map((area) => <li key={area.slug}><a href={`#${area.slug}`}>{titleCase(area.title)}<Arrow direction="down" /></a></li>)}
             </ul>
           </nav>
         }
@@ -33,7 +34,7 @@ export default function OurWorkPage() {
                 <EditorialImage {...area.image} sizes="(max-width: 860px) calc(100vw - 40px), 40vw" aspect="4 / 3" className="area__media" />
                 <div className="area__copy">
                   <span className="index">{String(index + 1).padStart(2, "0")}</span>
-                  <h2>{area.title}</h2>
+                  <h2>{titleCase(area.title)}</h2>
                   <p>{area.body}</p>
                 </div>
               </li>
@@ -45,7 +46,7 @@ export default function OurWorkPage() {
       <section className="section section--brand" aria-labelledby="journey-title">
         <div className="container">
           <div className="section-head section-head--wide">
-            <h2 id="journey-title">{ourWork.journey.title}</h2>
+            <h2 id="journey-title">{titleCase(ourWork.journey.title)}</h2>
           </div>
           <Steps steps={ourWork.journey.steps} label={ourWork.journey.title} />
         </div>
