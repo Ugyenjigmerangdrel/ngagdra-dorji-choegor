@@ -50,8 +50,8 @@ export default async function DonatePage({ searchParams }: { searchParams: Promi
               <>
                 <dl className="facts">
                   {bank.bankName ? <div><dt>Bank</dt><dd>{bank.bankName}</dd></div> : null}
-                  {bank.accountName ? <div><dt>Account name</dt><dd>{bank.accountName}</dd></div> : null}
-                  <div><dt>Account number</dt><dd className="facts__number">{bank.accountNumber}</dd></div>
+                  {bank.accountName ? <div><dt>Account Name</dt><dd>{bank.accountName}</dd></div> : null}
+                  <div><dt>Account Number</dt><dd className="facts__number">{bank.accountNumber}</dd></div>
                 </dl>
                 {bank.donationNote ? <p className="note form-note">{bank.donationNote}</p> : null}
               </>
@@ -60,7 +60,7 @@ export default async function DonatePage({ searchParams }: { searchParams: Promi
             )}
             <dl className="facts facts--compact form-note">
               <div><dt>Phone No.</dt><dd>{phone}</dd></div>
-              <div><dt>Email address</dt><dd><a className="inline-link" href={`mailto:${email}`}>{email}</a></dd></div>
+              <div><dt>Email Address</dt><dd><a className="inline-link" href={`mailto:${email}`}>{email}</a></dd></div>
             </dl>
           </div>
         </div>

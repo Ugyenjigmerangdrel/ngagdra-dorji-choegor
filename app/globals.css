@@ -641,7 +641,9 @@ details summary:hover { text-decoration-color: var(--brand); }
 .footer-identity__name { margin: 0; font-family: var(--serif); font-weight: 500; font-size: 26px; line-height: 1.1; letter-spacing: -.024em; }
 .footer-identity > p:last-child { color: #aaa49c; margin-top: 16px; }
 .footer .eyebrow { color: #a19b93; }
-.footer-links { grid-column: 7 / span 6; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+.footer-links { grid-column: 7 / span 6; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 32px; }
+/* Each column (a heading and up to five links) shares the grid's rows, so a heading that wraps, like "Network & Chronicle", pushes its neighbours' links down with it and they stay level. */
+.footer-links > div { display: grid; grid-row: span 6; grid-template-rows: subgrid; align-content: start; }
 .footer-links a { display: flex; align-items: center; min-height: 44px; font-size: 14px; color: #d8d2c8; }
 .footer-links a:hover { color: #fff; }
 .footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding-block: 22px; border-top: 1px solid #393632; font-size: 13px; color: #aaa49c; }
@@ -757,6 +759,7 @@ details summary:hover { text-decoration-color: var(--brand); }
   .pager a:last-child { text-align: left; justify-items: start; border-top: 1px solid var(--rule); }
   .facts > div { grid-template-columns: 6rem minmax(0, 1fr); }
   .footer-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .footer-links > div:nth-child(3) { margin-top: 32px; }
   .footer-bottom { flex-direction: column; }
 }
 
@@ -1078,6 +1081,8 @@ h1, .closer__title, .home-intro__head h2, .home-network__head h2, .home-pillars 
 .facts__number { font-size: var(--t-title); font-variant-numeric: tabular-nums; letter-spacing: .02em; }
 .inline-link { text-decoration: underline; text-decoration-color: var(--rule-strong); text-underline-offset: 4px; overflow-wrap: anywhere; }
 .inline-link:hover { text-decoration-color: var(--brand); }
+/* Contact links (phone, email, Telegram) get a finger-sized tap area; padding on an inline link does not move the text. */
+@media (pointer: coarse) { .inline-link { padding-block: 12px; } }
 
 /* The member field belongs to the membership purpose; the screenshot and journal number to a bank transfer. */
 .field--member { display: none; }
@@ -1127,7 +1132,7 @@ h1, .closer__title, .home-intro__head h2, .home-network__head h2, .home-pillars 
 .months__key span { display: inline-flex; align-items: center; gap: 8px; }
 .months__key span::before { content: ""; width: 10px; height: 10px; border: 1.5px solid var(--rule-strong); border-radius: 50%; }
 .months__key span[data-state="paid"]::before { background: var(--brand); border-color: var(--brand); }
-.link-button { border: 0; background: none; cursor: pointer; color: inherit; font-family: inherit; }
+.link-button { border: 0; background: none; padding-inline: 0; cursor: pointer; color: inherit; font-family: inherit; }
 .section--tight { padding-block: clamp(40px, 6vw, 80px); }
 .member-now + .actions, .member-now + .note + .actions { margin-top: 24px; }
 

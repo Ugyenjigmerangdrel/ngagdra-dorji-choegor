@@ -37,9 +37,9 @@ export default async function MemberPayPage() {
               <>
                 <dl className="facts">
                   {bank.bankName ? <div><dt>Bank</dt><dd>{bank.bankName}</dd></div> : null}
-                  {bank.accountName ? <div><dt>Account name</dt><dd>{bank.accountName}</dd></div> : null}
+                  {bank.accountName ? <div><dt>Account Name</dt><dd>{bank.accountName}</dd></div> : null}
                   <div>
-                    <dt>Account number</dt>
+                    <dt>Account Number</dt>
                     <dd className="facts__copy"><span className="facts__number">{bank.accountNumber}</span><CopyButton value={bank.accountNumber} /></dd>
                   </div>
                 </dl>

@@ -47,7 +47,7 @@ export function MemberPayForm({ monthlyAmount }: { monthlyAmount: number }) {
       <FormProblems state={state} />
 
       <div className="field">
-        <span className="field__label" id="months-label">Number of months</span>
+        <span className="field__label" id="months-label">Number of Months</span>
         <div className="stepper" role="group" aria-labelledby="months-label">
           <button type="button" onClick={() => changeMonths(months - 1)} disabled={months <= 1} aria-label="One month fewer">−</button>
           <output aria-live="polite">{months} {months === 1 ? "month" : "months"}</output>
@@ -63,7 +63,7 @@ export function MemberPayForm({ monthlyAmount }: { monthlyAmount: number }) {
       </div>
 
       <div className={`field${errors.proof ? " field--error" : ""}`}>
-        <span className="field__label" id="proof-label">Screenshot of the payment</span>
+        <span className="field__label" id="proof-label">Screenshot of the Payment</span>
         <label className={`picker${file ? " picker--chosen" : ""}`}>
           <input
             name="proof"

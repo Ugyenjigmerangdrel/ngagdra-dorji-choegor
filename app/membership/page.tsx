@@ -102,8 +102,8 @@ export default function MembershipPage() {
             <dl className="facts">
               <div><dt>Address</dt><dd>{contacts.address}</dd></div>
               <div><dt>Phone No.</dt><dd>{contacts.phones.map((phone, index) => <span key={phone}>{index ? " / " : ""}<a className="inline-link" href={tel(phone)}>{phone}</a></span>)}</dd></div>
-              <div><dt>WhatsApp No</dt><dd>{contacts.secretary.name}, <a className="inline-link" href={`https://wa.me/${contacts.secretary.whatsapp.replace(/\D/g, "")}`}>{contacts.secretary.whatsapp}</a></dd></div>
-              <div><dt>Email address</dt><dd><a className="inline-link" href={`mailto:${contacts.email}`}>{contacts.email}</a></dd></div>
+              <div><dt>WhatsApp No.</dt><dd>{contacts.secretary.name}, <a className="inline-link" href={`https://wa.me/${contacts.secretary.whatsapp.replace(/\D/g, "")}`}>{contacts.secretary.whatsapp}</a></dd></div>
+              <div><dt>Email Address</dt><dd><a className="inline-link" href={`mailto:${contacts.email}`}>{contacts.email}</a></dd></div>
               <div><dt>Telegram Group</dt><dd><a className="inline-link" href={contacts.telegram} rel="noopener noreferrer">{contacts.telegram.replace("https://", "")}</a></dd></div>
             </dl>
           </div>

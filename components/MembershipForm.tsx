@@ -19,7 +19,7 @@ export function MembershipForm() {
         <dl className="facts">
           <div><dt>Member ID</dt><dd>{state.code}</dd></div>
           <div><dt>Name</dt><dd>{state.name}</dd></div>
-          {state.amount ? <div><dt>Monthly contribution</dt><dd>Nu. {state.amount.toLocaleString("en-IN")}</dd></div> : null}
+          {state.amount ? <div><dt>Monthly Contribution</dt><dd>Nu. {state.amount.toLocaleString("en-IN")}</dd></div> : null}
           <div><dt>Registered</dt><dd>{longDate(state.date)}</dd></div>
           <div><dt>Status</dt><dd>Pending verification</dd></div>
         </dl>
