@@ -3,6 +3,7 @@ import { redirect } from "next/navigation";
 import { CopyButton } from "@/components/CopyButton";
 import { SectionHead, TextLink } from "@/components/Editorial";
 import { MemberPayForm } from "@/components/MemberPayForm";
+import { MemberTabs } from "@/components/MemberTabs";
 import { PageHeader } from "@/components/PageHeader";
 import { getSiteSettings } from "@/lib/cms";
 import { currentMember } from "@/lib/member";
@@ -19,13 +20,14 @@ export default async function MemberPayPage() {
   const bank = settings && settings.accountNumber ? settings : null;
 
   return (
-    <>
+    <div className="member-app">
       <PageHeader
-        eyebrow="My membership"
+        eyebrow="My Membership"
         title="Send a payment"
         lead={`${member.name} · ${member.code}`}
         crumbs={[{ name: "Membership", path: "/membership" }, { name: "My membership", path: "/membership/account" }, { name: "Send a payment", path: "/membership/account/pay" }]}
       />
+      <MemberTabs />
 
       <section className="section section--band section--tight" aria-labelledby="transfer-title">
         <div className="container rail">
@@ -63,6 +65,6 @@ export default async function MemberPayPage() {
           </div>
         </div>
       </section>
-    </>
+    </div>
   );
 }

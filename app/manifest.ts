@@ -10,5 +10,7 @@ export default function manifest(): MetadataRoute.Manifest {
     background_color: "#faf8f4",
     theme_color: "#0d5b2d",
     icons: [{ src: "/logo.svg", sizes: "any", type: "image/svg+xml", purpose: "any" }],
+    // A long press on the installed icon opens My Membership directly.
+    shortcuts: [{ name: "My Membership", short_name: "Membership", url: "/membership/account" }],
   };
 }
